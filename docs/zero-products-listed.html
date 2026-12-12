@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Automating the Boring Parts">
 <meta property="og:image" content="https://hybs02.github.io/en-site/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I Built Tools to Sell Digital Products and Listed Zero", "description": "In June, Claude Code built me a tool and a 90-day plan for selling digital products. Five months later: zero listed, zero sales. Where it stalled, and why.", "url": "https://hybs02.github.io/en-site/zero-products-listed.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-11-05", "dateModified": "2026-11-05"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I Built Tools to Sell Digital Products and Listed Zero", "description": "In June, Claude Code built me a tool and a 90-day plan for selling digital products. Five months later: zero listed, zero sales. Where it stalled, and why.", "url": "https://hybs02.github.io/en-site/zero-products-listed.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-11-05", "dateModified": "2026-12-12"}</script>
 
 </head>
 <body>
@@ -26,12 +26,12 @@
   <p class="tagline">A non-engineer&#x27;s log of building income streams with Claude Code</p>
 </header>
 <main>
-<time>2026-11-05</time>
+<time>2026-11-05</time> <time class="updated" datetime="2026-12-12">Updated 2026-12-12</time>
 <h1>I Built Tools to Sell Digital Products and Listed Zero</h1>
 <p class="byline">Written by <a href="./about.html">Automating the Boring Parts</a></p>
 <div class="tags"><span class="tag">income</span><span class="tag">side income</span><a class="tag" href="./tag-claude-code.html">Claude Code</a><a class="tag" href="./tag-failure-log.html">failure log</a></div>
 
-<p>If AI has made your digital products and none of them are on sale yet, this is what that looks like on my end, with the numbers.</p>
+<p>If AI has made your digital products and none of them are on sale yet, here&#x27;s what that looked like for me, with the numbers. If they&#x27;re listed and just not selling, that&#x27;s a different problem: mine never got that far.</p>
 <p>On June 2, 2026, I had Claude Code build me a small tool for selling digital products. It plans a product, drafts the listing text, and records sales. It came with a 90-day plan: three products in the first week, thirty by day ninety.</p>
 <p>On November 1, the tool shows zero products and zero sales.</p>
 <h2>What I built</h2>
@@ -50,20 +50,20 @@ Next step: aim for 5 products first. The more you have, the better the odds one 
 <div class="table-wrap"><table><thead><tr><th>When</th><th>Plan</th><th>Actual</th></tr></thead><tbody><tr><td>Week 1</td><td>Pick a category, list the first 3 products</td><td>0</td></tr><tr><td>Day 30</td><td>10 products</td><td>0</td></tr><tr><td>Day 90 (August 31)</td><td>30 products, drop the categories that don&#x27;t sell</td><td>0</td></tr></tbody></table></div>
 <p>I never started product one. The <code>new</code> command, which creates the first product folder, has never been run.</p>
 <h2>I switched plans the same day</h2>
-<p>On the evening of June 2, the day the tool was built, I asked Claude Code for something else: a setup that keeps running with no listing work at all, not even pressing a publish button. That became the automatic publishing pipeline behind <a href="./self-updating-blog-github-pages.html">this site</a>.</p>
+<p>On the evening of June 2, the day the tool was built, I asked Claude Code for something else: a setup that keeps running with no listing work at all, not even pressing a publish button. That became the automatic publishing pipeline that <a href="./self-updating-blog-github-pages.html">this site</a> now runs on.</p>
 <p>Looking at that request now, the thing I was avoiding was the listing itself. The product tool was set up to stall at that step from the first day, because I had already decided I didn&#x27;t want to do it.</p>
 <h2>The second tool: ready, not listed</h2>
 <p>At the end of July, I had Claude Code build a second tool. My brief was short: a new income source, separate from everything I already had, that could bring in a small amount every day without upkeep. Claude Code looked at the options with me, and we landed on murder mystery party games: scripted mysteries a group plays together, with a rulebook, a role sheet for each player, a host guide and an ending. They sell as downloads on marketplaces for independent creators.</p>
-<p>I picked it after looking at one such marketplace on July 30. Murder mystery games had about 1,400 listings there. Tabletop RPG scenarios on the same site had about thirty times as many, yet the most popular murder mysteries had been favorited 4,000 to 12,000 times. Prices were mostly a few dollars to around twenty. The product is all text, so the thousandth copy costs the same as the first: nothing.</p>
-<p>The first game was written by the end of July and kept being revised. On October 30 it passed every check the tool runs: exactly one culprit, a secret for every character, and every inconsistency the AI testers flagged either fixed or marked as deliberate.</p>
+<p>I picked it after looking at one such marketplace on July 30. Murder mystery games had about 1,400 listings there. Tabletop RPG scenarios on the same site had about thirty times as many, yet the most popular murder mysteries had been favorited 4,000 to 12,000 times. Prices were mostly a few dollars to around twenty. The product is all text, so the thousandth copy costs the same as the first: nothing. That&#x27;s one marketplace on one day, not a market study, and yours will look different.</p>
+<p>The first game was written by the end of July and kept being revised. On October 30 it passed every check the tool runs except one, which I&#x27;ll come back to: exactly one culprit, a secret for every character, and every inconsistency the AI testers flagged either fixed or marked as deliberate.</p>
 <p>The blind test works like this. The tool hands a fresh AI instance only what players would see, with no access to the solution, and asks it to name the culprit and give odds for every suspect. Two instances read the first half of the game. Both picked the right culprit, but only at 35%, with the other suspects sharing the rest, which is what the first half is for. Two more read everything a group has by the end and named the culprit at 74% and 75%. When the script changed in substance, the old results were filed away and the test ran again, and there are five earlier rounds on file. Small wording fixes were logged without a rerun.</p>
-<p>Most of the listing work is in the tool too. It produces the product title, tags, description and cover image, and a Claude Code skill is written to fill in the marketplace&#x27;s listing form in the browser and stop before the publish button. That skill hasn&#x27;t run on the real form yet, because there&#x27;s no shop to list in. The price is worked out: this marketplace takes a percentage of each sale plus a fixed fee per order, so at the lowest price I looked at, fees would take about 21% of each sale, and at the default price I set, about 9% (fees as of July 2026).</p>
+<p>Most of the listing work is in the tool too. It produces the product title, tags, description and cover image, and a Claude Code skill is written to fill in the marketplace&#x27;s listing form in the browser and stop before the publish button. That skill hasn&#x27;t run on the real form yet, because there&#x27;s no shop to list in. The price is worked out. This marketplace takes a percentage of each sale plus a fixed fee per order, so the fixed part eats a much bigger share of a cheap product than of a mid-priced one, and I set the default price with that in mind.</p>
 <p>The tool&#x27;s final check lists one thing left. It&#x27;s the name I&#x27;d sell under, and that field is empty. Opening a shop and choosing the name is mine to do, and I haven&#x27;t.</p>
 <h2>What&#x27;s left between &quot;finished&quot; and &quot;for sale&quot;</h2>
 <p>This is the list of what stands between a finished product and a live listing. With the first tool, I never got to any of it. With the second, the tool has the last three rows prepared, but none of it has been tried on the real marketplace, because the first row isn&#x27;t done.</p>
 <div class="table-wrap"><table><thead><tr><th>Step</th><th>What it involves</th></tr></thead><tbody><tr><td>Open a shop</td><td>Create it and choose the name you sell under</td></tr><tr><td>Product page</td><td>Title, description, price, preview images</td></tr><tr><td>Rules</td><td>Check how the marketplace treats AI-made products, especially bulk listings</td></tr><tr><td>Last read</td><td>Read the thing yourself before pressing publish</td></tr></tbody></table></div>
 <p>None of it is hard. There&#x27;s no deadline, though, and nothing breaks if you don&#x27;t do it.</p>
-<p>Here too, the stall was in the part that wasn&#x27;t automated. This blog went quiet for 99 days, which I wrote about in <a href="./blog-quiet-99-days.html">the post before this one</a>, because publishing was automated and adding posts wasn&#x27;t. With the second tool, most of the listing is prepared, though not yet tested on the real form, and what&#x27;s left is a decision.</p>
+<p>Here too, the stall was in the part that wasn&#x27;t automated. This blog went quiet for 99 days, which I wrote about in <a href="./blog-quiet-99-days.html">the post before this one</a>. Nobody was adding posts, and on this site the publishing job had never been switched on either. With the second tool, most of the listing is prepared, though not yet tested on the real form, and what&#x27;s left is a decision.</p>
 <h2>If yours are made but not listed</h2>
 <ul>
 <li>Count what&#x27;s listed, not what&#x27;s finished. My dashboard has said 0 since June.</li>
@@ -72,7 +72,7 @@ Next step: aim for 5 products first. The more you have, the better the odds one 
 </ul>
 <blockquote><p>For the product in this folder, write the listing title, description, tags and price, list every step to publish it on my marketplace, and tell me which steps need a decision from me.</p></blockquote>
 <h2>I haven&#x27;t decided what&#x27;s next</h2>
-<p>I haven&#x27;t decided whether to keep going or drop it, or when I&#x27;ll pick the name.</p>
+<p>I haven&#x27;t decided whether to keep going or drop it, or when I&#x27;ll pick the name. As of December 12, both tools still show zero products listed, and the name field is still empty.</p>
 <p>In money, I haven&#x27;t lost anything. Both tools run on my PC, and the Claude subscription they use is one I pay for anyway. What I lost is information. If the plan had run, thirty products would have been up by the end of August, and I&#x27;d know which kinds sell. This site earns nothing either, so far. When a product goes up, the numbers will be here.</p>
 <aside class="cta"><h3>About this site</h3><p>I'm documenting what it actually takes to build automated income streams as a non-engineer, including the parts that failed. <a href="./self-updating-blog-github-pages.html">Start with the build log</a>.</p></aside>
 
