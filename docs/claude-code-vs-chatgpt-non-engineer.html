@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Automating the Boring Parts">
 <meta property="og:image" content="https://hybs02.github.io/en-site/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Code vs ChatGPT: What It Does That a Chat Window Can't", "description": "Not a benchmark. Four things I watched Claude Code do in the folders behind this blog and a Chrome extension, and the parts of the work it still left to me.", "url": "https://hybs02.github.io/en-site/claude-code-vs-chatgpt-non-engineer.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-07-25", "dateModified": "2026-11-21"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude Code vs ChatGPT: What It Does That a Chat Window Can't", "description": "Not a benchmark. Four things I watched Claude Code do in the folders behind this blog and a Chrome extension, and the parts of the work it still left to me.", "url": "https://hybs02.github.io/en-site/claude-code-vs-chatgpt-non-engineer.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-07-25", "dateModified": "2026-12-20"}</script>
 
 </head>
 <body>
@@ -26,7 +26,7 @@
   <p class="tagline">A non-engineer&#x27;s log of building income streams with Claude Code</p>
 </header>
 <main>
-<time>2026-07-25</time> <time class="updated" datetime="2026-11-21">Updated 2026-11-21</time>
+<time>2026-07-25</time> <time class="updated" datetime="2026-12-20">Updated 2026-12-20</time>
 <h1>Claude Code vs ChatGPT: What It Does That a Chat Window Can&#x27;t</h1>
 <p class="byline">Written by <a href="./about.html">Automating the Boring Parts</a></p>
 <div class="tags"><a class="tag" href="./tag-claude-code.html">Claude Code</a><span class="tag">tools</span><span class="tag">non-engineer</span><a class="tag" href="./tag-build-log.html">build log</a></div>
@@ -34,7 +34,7 @@
 <p>For about a year my workflow was: ask the chat assistant a question, get a block of code, paste it into a file, run it, watch it fail, paste the error back, get a revision, paste that in, run it again.</p>
 <p>That loop is where I lived. And I got things done in it. But every single step of it was me acting as a courier between two systems that couldn&#x27;t see each other.</p>
 <p>Claude Code removes the courier. That&#x27;s the one-line summary, and everything below is me being specific about what that changes when you can&#x27;t read the code you&#x27;re carrying.</p>
-<p>Short answer: ChatGPT in a browser tab sees only what you paste into it. Claude Code works inside a folder on your computer, reads the files, runs them and reads the errors itself. Everything below comes from building this blog, the pipeline behind it and the first site I ran on that pipeline, plus one browser extension.</p>
+<p>Short answer: ChatGPT in a browser tab sees only what you paste into it. Claude Code works inside a folder on your computer, reads the files, runs them and reads the errors itself. Everything below comes from building this blog and the pipeline behind it.</p>
 <h2>The difference isn&#x27;t intelligence, it&#x27;s access</h2>
 <p>Let me set the comparison up fairly, because &quot;X beats Y&quot; posts usually cheat here.</p>
 <p>The model answering me in a chat window is very capable. ChatGPT isn&#x27;t limited to a chat window anymore either: its desktop app now includes Codex, which works in a folder you pick, runs commands and edits files. Nothing on this site was built with it, so I&#x27;m not comparing it here. What I&#x27;m comparing is the way I actually worked before: a chat window that sees what I paste and produces text I have to place somewhere. The gap between its output and my working system was me, and I&#x27;m the unreliable part.</p>
@@ -56,10 +56,9 @@
 <p>A chat window could have written me the code for it, file by file. What it can&#x27;t do is test the result. Claude Code loaded the extension into Chrome on my laptop and ran 61 checks against it: formatting, error display, search, the paid features staying locked, and no network requests from the free ones. Then it measured how long a 50 MB file took to show up, with and without the extension.</p>
 <p>None of that is clever. It&#x27;s boring mechanical work, and boring mechanical work at volume is exactly what a chat interface cannot absorb, because every step needs a human to copy something from one window into another.</p>
 <p>The caveat is the same one as everywhere else on this site: the extension still isn&#x27;t in the store. Building it was the fast part.</p>
-<h3>The log I never opened</h3>
-<p>The same <a href="./self-updating-blog-github-pages.html">automatic publishing pipeline</a> behind this site ran the first site I built on this pipeline, and there it died and stayed dead for over a month without my noticing. The cause was a trivial formatting difference in a scheduler file: wrong line endings for Windows.</p>
-<p>The errors weren&#x27;t hidden. They had been piling up in a log file the entire time, and I had never once opened it. When I finally asked what was wrong, the tool read the log, read the scheduler file, spotted the mismatch and fixed it.</p>
-<p>I could not have pasted that log into a chat, because I didn&#x27;t know it existed. Which is a fair summary of the whole difference: <strong>a chat assistant can only help with what you already know to show it.</strong></p>
+<h3>The sitemap I never resubmitted</h3>
+<p>On December 5 a scheduled Claude Code run opened Google Search Console in my signed-in browser and read it for me. The sitemap I&#x27;d submitted on launch day showed Couldn&#x27;t fetch, and Google knew about one page of this site. The run also checked the sitemap address itself, found it returned normally with 15 pages, and noticed that the robots.txt line pointing to it does nothing on a github.io subfolder. All of that is in <a href="./one-month-status-zero-impressions.html">the one-month status report</a>.</p>
+<p>I could not have pasted any of that into a chat, because I hadn&#x27;t opened the report since July. Which is a fair summary of the whole difference: <strong>a chat assistant can only help with what you already know to show it.</strong> The fix itself, resubmitting, is one button, and that part is still mine to press.</p>
 <h2>What it doesn&#x27;t do, and where I still get burned</h2>
 <p>I&#x27;d be selling you something if I stopped here.</p>
 <p><strong>It does what you asked, not what you needed.</strong> The broken tables were my fault, structurally. I never said &quot;I&#x27;m going to use tables in my articles,&quot; so the generator never handled them. It executes the request precisely. Noticing what&#x27;s missing from the request stays your job, and that&#x27;s the job that actually requires taste.</p>

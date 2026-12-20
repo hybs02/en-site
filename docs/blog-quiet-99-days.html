@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Automating the Boring Parts">
 <meta property="og:image" content="https://hybs02.github.io/en-site/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "My Automated Blog Went 99 Days Without a Post. Nothing Broke.", "description": "A few posts in July, then 99 days of silence. Nothing failed; the queue was empty. How I made the refill a Claude Code skill, and what an AI reviewer found.", "url": "https://hybs02.github.io/en-site/blog-quiet-99-days.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-11-02", "dateModified": "2026-12-09"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "My Automated Blog Went 99 Days Without a Post. Nothing Broke.", "description": "A few posts in July, then 99 days of silence. Nothing failed; the queue was empty. How I made the refill a Claude Code skill, and what an AI reviewer found.", "url": "https://hybs02.github.io/en-site/blog-quiet-99-days.html", "author": {"@type": "Organization", "name": "Automating the Boring Parts"}, "publisher": {"@type": "Organization", "name": "Automating the Boring Parts"}, "datePublished": "2026-11-02", "dateModified": "2026-12-20"}</script>
 
 </head>
 <body>
@@ -26,7 +26,7 @@
   <p class="tagline">A non-engineer&#x27;s log of building income streams with Claude Code</p>
 </header>
 <main>
-<time>2026-11-02</time> <time class="updated" datetime="2026-12-09">Updated 2026-12-09</time>
+<time>2026-11-02</time> <time class="updated" datetime="2026-12-20">Updated 2026-12-20</time>
 <h1>My Automated Blog Went 99 Days Without a Post. Nothing Broke.</h1>
 <p class="byline">Written by <a href="./about.html">Automating the Boring Parts</a></p>
 <div class="tags"><a class="tag" href="./tag-build-log.html">build log</a><a class="tag" href="./tag-failure-log.html">failure log</a><a class="tag" href="./tag-automation.html">automation</a><a class="tag" href="./tag-claude-code.html">Claude Code</a></div>
@@ -36,11 +36,11 @@
 <h2>Nothing failed. The queue was empty.</h2>
 <p>The <a href="./self-updating-blog-github-pages.html">setup behind this site</a> can publish on its own. Finished posts wait in a queue folder, and a scheduled task on my PC takes the next one on Mondays and Thursdays and runs the whole chain: build, push, deploy.</p>
 <p>On this site, the queue was empty and I had never switched the scheduled task on. So for 99 days nothing ran, and nothing logged an error.</p>
-<p>The first site I built on this pipeline had gone quiet too, and there the scheduler did run. On most Monday and Thursday mornings it woke up, found nothing to publish, wrote <code>BACKLOG_EMPTY</code> to its log and exited with success. I&#x27;d designed an empty queue to count as a normal ending rather than an error, so nothing ever turned red.</p>
+<p>Even with the task switched on, an empty queue wouldn&#x27;t have looked like a failure. The pipeline treats it as a normal ending: the scheduler wakes up, finds nothing to publish, writes <code>BACKLOG_EMPTY</code> to its log and exits with success, so nothing ever turns red.</p>
 <h2>If your scheduled blog has gone quiet</h2>
 <p>These are the checks that would have told me in a minute:</p>
 <ul>
-<li>Open the publish log, not just the site. On that first site it said <code>BACKLOG_EMPTY</code> twice a week, week after week.</li>
+<li>Open the publish log, not just the site. An empty queue says <code>BACKLOG_EMPTY</code> there twice a week and nowhere else.</li>
 <li>In Windows Task Scheduler, find the task and read Last Run Time and Last Run Result. A result of &quot;The operation completed successfully. (0x0)&quot; means the job ran and exited normally. It doesn&#x27;t mean anything was published.</li>
 <li>Count the files in the queue folder. Zero files and a successful task is exactly the state I was in.</li>
 <li>If there&#x27;s no task at all, the site was never automated in the first place. That was this one.</li>
@@ -48,7 +48,7 @@
 <h2>The step I never automated</h2>
 <p>Writing new posts was always meant to be a human step. When I built the pipeline, Claude Code&#x27;s cloud scheduler couldn&#x27;t reach my setup, and I couldn&#x27;t get it to run unattended on the PC either. I also wanted to read every post before it went out. So the plan was simple: when the queue gets low, I ask Claude Code to write more, I read the drafts, and the approved ones go in the queue.</p>
 <p>I did build a warning: a <a href="./blog-dashboard-warnings.html">small control panel</a> that flags a queue running low or empty. It only warns me while it&#x27;s open, and I wasn&#x27;t opening it.</p>
-<p>I&#x27;d learned this once already. That same pipeline once sat dead for over a month because a launcher file had the wrong line endings and I never read the log. A warning you have to go and look at isn&#x27;t much of a warning, and knowing that didn&#x27;t stop it from happening again.</p>
+<p>A warning you have to go and look at isn&#x27;t much of a warning.</p>
 <h2>Refilling is now a Claude Code skill</h2>
 <p>This time I didn&#x27;t just ask for more posts. I asked Claude Code to turn the whole refill job into a skill. In Claude Code, a skill is a written procedure plus a few small scripts, kept together, which it follows whenever I ask for that kind of job.</p>
 <div class="table-wrap"><table><thead><tr><th>Step</th><th>What happens</th></tr></thead><tbody><tr><td>Health check</td><td>Days since the last post, posts in the queue, whether the scheduled task exists, whether the live site responds</td></tr><tr><td>Topic</td><td>Candidates come from things I actually built or broke on my PC, and I pick</td></tr><tr><td>Interview</td><td>It asks me for anything that isn&#x27;t in my files: a number, a reason, the exact error text</td></tr><tr><td>Draft</td><td>Written to match the existing posts</td></tr><tr><td>Machine checks</td><td>Word count, links, hype phrases, stock AI phrases</td></tr><tr><td>Blind review</td><td>A separate Claude instance reads the draft cold and critiques it</td></tr><tr><td>Gate</td><td>Only a draft with zero machine-check errors and no required fixes left from the review goes in the queue</td></tr></tbody></table></div>
@@ -68,7 +68,7 @@
 <p>The post queued behind this one went out on November 5: <a href="./zero-products-listed.html">the tool I built to sell digital products, and why it still lists zero of them</a>. Posts go out on Mondays and Thursdays, one at a time.</p>
 <p>The skill drafted two more, a GPU speed test and a video encoder comparison, and I held them back. They were accurate, but they were about the tools, not about the blog or about earning anything, which is what this site is for.</p>
 <p>The skill fixed the refill, but it still only ran when I asked, which is how the queue got empty in the first place. It now runs without me: a Claude Code scheduled task starts it twice a week, and it queues a draft only if the draft passes the gates, with no approval from me. How that works, and what its first run held back, is in <a href="./blog-refills-itself.html">the post about the blog refilling itself</a>.</p>
-<p>It hasn&#x27;t kept the queue full. After the November 16 post the queue hit zero, and four of the next five publish days went out empty. The first three are in <a href="./three-missed-slots.html">the post about three missed slots</a>.</p>
+<p>It hasn&#x27;t kept the queue full. After the November 16 post the queue hit zero, and seven of the nine publish days from November 19 to December 17 went out empty. The first three are in <a href="./three-missed-slots.html">the post about three missed slots</a>.</p>
 <p>An alert that comes to me, an email or a phone notification when the queue reaches zero, still isn&#x27;t built. The health check is the first thing every run does. The status report for the first month, numbers and all, is <a href="./one-month-status-zero-impressions.html">the post on 0 Search Console impressions</a>.</p>
 <p>This site carries no ads and has earned nothing so far, so the 99 days didn&#x27;t cost money. On a site that did earn, the same silence would have had a price, and the scheduler would have reported success the whole time.</p>
 <aside class="cta"><h3>About this site</h3><p>I'm documenting what it actually takes to build automated income streams as a non-engineer, including the parts that failed. <a href="./self-updating-blog-github-pages.html">Start with the build log</a>.</p></aside>
